@@ -287,6 +287,8 @@ Instead of asking, "What is the best build?", ask, "What are the three most usef
 
 ## Quick Return Checklist
 
+[Open the standalone Returning Player Checklist](../checklists/returning-player-checklist.md).
+
 - [ ] Account details reviewed
 - [ ] Current platform news checked
 - [ ] One main character selected
@@ -303,6 +305,8 @@ Instead of asking, "What is the best build?", ask, "What are the three most usef
 
 ## SSC and Community Resources
 
+- [SSC Ship-Building Fundamentals](ship-building-fundamentals.md)
+- [Back to STO in 2026 on the SSC website](https://starfleetstrategiccommand.com/2026/10/returning-to-star-trek-online-2026/)
 - [Starfleet Strategic Command website](https://starfleetstrategiccommand.com/)
 - [SSC Academy](https://starfleetstrategiccommand.com/academy/)
 - [SSC Resources](https://starfleetstrategiccommand.com/resources/)

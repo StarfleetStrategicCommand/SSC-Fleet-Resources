@@ -27,4 +27,4 @@ Do not submit:
 
 SSC maintainers review proposed changes before publication. Submission does not guarantee acceptance. Material might be edited for accuracy, tone, formatting, or consistency.
 
-For general fleet discussion, use the [SSC Fleet Forum](https://starfleetstrategiccommand.com/ssc-forum/).
+For general fleet discussion, use the [SSC Fleet Forum](https://starfleetstrategiccommand.com/starfleet-strategic-command-forum/).
