@@ -20,6 +20,10 @@ This repository brings SSC guides, checklists, event information, and community 
 - [Star Trek Online Ship-Building Fundamentals](guides/ship-building-fundamentals.md)  
   Define a ship's role, align equipment and abilities, test changes, control costs, and request a useful build review.
 
+### SSC Website Guides
+
+- [How to Get the Well Travelled Space Trait](https://starfleetstrategiccommand.com/2026/11/sto-well-travelled-trait/)
+
 ## Contribute
 
 Read [Contributing to SSC Resources](CONTRIBUTING.md) to report outdated information, suggest a guide, or submit a correction.
@@ -36,13 +40,12 @@ Read [Contributing to SSC Resources](CONTRIBUTING.md) to report outdated informa
 - [Instagram](https://www.instagram.com/ssc_fleet/)
 - [X](https://x.com/SSCFleet)
 - [Threads](https://www.threads.com/@ssc_fleet)
-- [YouTube](https://www.youtube.com/@TheOriginalSSC)
+- [YouTube](https://www.youtube.com/@StarfleetStrategicCommand)
 
 ## Repository Structure
 
 - `guides/` contains player and fleet guides.
 - `checklists/` contains quick-reference resources.
-- `events/` contains reusable event information.
 - `assets/` contains approved public SSC media files when available.
 
 ## About Starfleet Strategic Command
