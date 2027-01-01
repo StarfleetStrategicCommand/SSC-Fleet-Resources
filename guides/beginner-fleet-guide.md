@@ -225,6 +225,7 @@ Choose your next fleet using what you learned about your schedule, preferred con
 ## Related SSC Guides
 
 - [Read the New Captain Fleet Guide](https://starfleetstrategiccommand.com/2026/08/star-trek-online-beginner-fleet-guide/)
+- [Compare casual and competitive STO fleets](https://starfleetstrategiccommand.com/2026/12/casual-vs-competitive-sto-fleets/)
 - [Learn how to choose a Star Trek Online fleet](https://starfleetstrategiccommand.com/2026/08/how-to-choose-a-star-trek-online-fleet/)
 
 ## About Starfleet Strategic Command
